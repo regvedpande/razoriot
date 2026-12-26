@@ -1,8 +1,21 @@
+![Employee Operations — LEGACY MVC STUDY](docs/portfolio/cover.svg)
+
 # Employee Operations | Legacy MVC Study
 
-**C# · ASP.NET MVC 5 · .NET Framework 4.7.2**
+`C#` &nbsp; `ASP.NET MVC 5` &nbsp; `.NET Framework 4.7.2`
 
 An existing ASP.NET MVC employee-management codebase with account, employee and login controllers, data access and Razor views.
+
+[Explore the source](#explore-the-source) · [Project notes](#project-notes) · [License](#license) · [Portfolio](https://github.com/regvedpande)
+
+---
+
+## At a glance
+
+| Legacy project | What to explore |
+| :--- | :--- |
+| **Account controllers** | Employee views |
+| **Legacy data access** | See the implementation and project-specific notes below. |
 
 ## Explore the source
 
@@ -18,4 +31,6 @@ Open the solution in Visual Studio on Windows with the .NET Framework 4.7.2 targ
 
 See [LICENSE](LICENSE).
 
-[Back to engineering portfolio](https://github.com/regvedpande)
+---
+
+<sub>Regved Pande · [Engineering portfolio](https://github.com/regvedpande)</sub>
